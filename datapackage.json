@@ -1,0 +1,128 @@
+{
+  "name": "films",
+  "title": "11,000 Notable Films, 1910s to 2026",
+  "description": "More than one in five of the world's best-documented films has no English in it. This is an open list of 11,182 films with directors, cast, languages, countries, genres, length and major awards, linked to IMDb, TMDB and Wikipedia.",
+  "keywords": [
+    "film database",
+    "open movie dataset",
+    "movies csv",
+    "film directors",
+    "film languages",
+    "imdb id",
+    "wikidata films"
+  ],
+  "licenses": [
+    {
+      "name": "CC0-1.0",
+      "title": "Creative Commons Zero: all structured data in Wikidata is released into the public domain",
+      "path": "https://www.wikidata.org/wiki/Wikidata:Licensing"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Wikidata, through the Wikidata Query Service",
+      "path": "https://query.wikidata.org/"
+    }
+  ],
+  "status": "structured",
+  "upkeep": {
+    "mode": "frozen",
+    "snapshot": "2026-12-25"
+  },
+  "resources": [
+    {
+      "name": "film-list",
+      "path": "data/films.csv",
+      "title": "Films: one row per film",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "wikidata_id"
+        ],
+        "fields": [
+          {
+            "name": "wikidata_id",
+            "type": "string",
+            "description": "Wikidata id of the film. The same id is used in films, film-plots and film-tone."
+          },
+          {
+            "name": "title",
+            "type": "string",
+            "description": "English title on Wikidata."
+          },
+          {
+            "name": "original_title",
+            "type": "string",
+            "description": "Title in the original language. Blank where Wikidata has none."
+          },
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Year of first release."
+          },
+          {
+            "name": "minutes",
+            "type": "integer",
+            "description": "Length in minutes. Where Wikidata lists several cuts, the middle one."
+          },
+          {
+            "name": "directors",
+            "type": "string",
+            "description": "Directors, separated by semicolons."
+          },
+          {
+            "name": "cast",
+            "type": "string",
+            "description": "Actors and voice actors, separated by semicolons. Wikidata's order, which is not billing order."
+          },
+          {
+            "name": "countries",
+            "type": "string",
+            "description": "Countries of origin, separated by semicolons."
+          },
+          {
+            "name": "languages",
+            "type": "string",
+            "description": "Original languages of the film, separated by semicolons."
+          },
+          {
+            "name": "genres",
+            "type": "string",
+            "description": "Genres, separated by semicolons."
+          },
+          {
+            "name": "awards_won",
+            "type": "string",
+            "description": "Top prizes won, from the nine tracked, separated by semicolons."
+          },
+          {
+            "name": "awards_nominated",
+            "type": "string",
+            "description": "Top prizes nominated for but not won, from the nine tracked, separated by semicolons."
+          },
+          {
+            "name": "wikimedia_pages",
+            "type": "integer",
+            "description": "Number of pages about the film on Wikimedia sites: Wikipedia in each language, plus a few such as Wikiquote. A rough measure of how well known it is."
+          },
+          {
+            "name": "imdb_id",
+            "type": "string",
+            "description": "IMDb id."
+          },
+          {
+            "name": "tmdb_id",
+            "type": "string",
+            "description": "The Movie Database (TMDB) id."
+          },
+          {
+            "name": "wikipedia_url",
+            "type": "string",
+            "description": "English Wikipedia article."
+          }
+        ]
+      }
+    }
+  ]
+}

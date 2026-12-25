@@ -1,0 +1,2 @@
+# Always in the catalogue, whatever the other rules say. One Wikidata ID per line, then a comment.
+# For series that matter as films.
